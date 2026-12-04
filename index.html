@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Specialization Advisor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+  <a class="skip" href="#view">Skip to content</a>
+  <header class="topbar">
+    <a class="brand" href="#/"><img src="assets/logo.png" alt="Université 8 Mai 1945 Guelma logo" width="46" height="46"><span><strong>Specialization Advisor</strong><small>Université 8 Mai 1945 Guelma</small></span></a>
+    <nav id="nav" aria-label="Main">
+      <a href="#/" data-route="">Recommendation</a>
+      <a href="#/students" data-route="students">Students</a>
+      <a href="#/specializations" data-route="specializations">Specializations</a>
+      <a href="#/criteria" data-route="criteria">Criteria</a>
+      <a href="#/scores" data-route="scores">Scores</a>
+    </nav>
+  </header>
+
+  <main id="view" tabindex="-1"></main>
+
+  <div id="toasts" class="toasts" role="status" aria-live="polite"></div>
+
+  <script src="assets/vendor/three.min.js"></script>
+  <script src="assets/scene.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
