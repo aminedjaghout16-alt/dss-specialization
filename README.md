@@ -79,15 +79,19 @@ flowchart LR
     subgraph System["Specialization Advisor (DSS)"]
         UC1(["Manage students"])
         UC2(["Manage specializations"])
-        UC3(["Manage criteria & weights"])
-        UC4(["Enter evaluations (1–10)"])
+        UC3(["Manage criteria and weights"])
+        UC4(["Enter evaluations 1-10"])
         UC5(["Calculate WSM scores"])
-        UC6(["View ranking & ties"])
+        UC6(["View ranking and ties"])
         UC7(["Get recommendation"])
         UC8(["Visualize 3D comparison"])
     end
 
-    Student(["👤 Student"]) --> UC1
+    Student(["👤 Student"])
+    Advisor(["🧑‍🏫 Advisor"])
+    WSM(["WSM Engine"])
+
+    Student --> UC1
     Student --> UC2
     Student --> UC3
     Student --> UC4
@@ -96,12 +100,12 @@ flowchart LR
     Student --> UC7
     Student --> UC8
 
-    Advisor(["🧑‍🏫 Advisor"]) --> UC5
+    Advisor --> UC5
     Advisor --> UC6
     Advisor --> UC7
 
-    UC5 -.-> «include» WSM
-    UC7 -.-> «include» WSM
+    UC5 -.->|include| WSM
+    UC7 -.->|include| WSM
 ```
 
 *Every calculation and recommendation path goes through the same WSM engine
