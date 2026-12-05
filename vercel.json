@@ -1,7 +1,7 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
-  "buildCommand": "mkdir -p dist && cp -r public/. dist/",
+  "buildCommand": "mkdir -p dist && cp -r public/. dist/ && rm -f dist/api.php",
   "outputDirectory": "dist",
   "functions": {
     "api/*.php": {
